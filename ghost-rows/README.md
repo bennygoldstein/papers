@@ -17,7 +17,7 @@ A Ghost Rows edit is a short list of turns. A finder picks about a hundred hidde
 
 On Qwen3.5-9B, turning 114 units by 10 degrees cut the tokens spent on unseen reasoning prompts by 17.7%, cut runs that hit the output limit from 69 to 31 of 360, and raised right answers from 76.1% to 86.9%. The same turn on 114 random units, or about a random direction, cut only 2.8 to 4.2%. On Qwen3.8-27B, with units found afresh, a 15-degree turn cut tokens by 19.2% with accuracy held (94.8% to 95.9%). On a 70B model from a different family, DeepSeek-R1-Distill-Llama-70B, the same recipe cut tokens by 28.5% with right answers 93.3% to 94.3%, against about 6% for random units. On a mixture-of-experts model, gpt-oss-20b, where the units sit inside individual experts, it cut tokens by 22.9% with right answers 97.0% to 97.2%, while random units cut nothing. An edit made before real 4-bit quantization survived it: the turn measured 9.99 degrees after compression, against 10 degrees before, and still cut tokens by 16.6% while raising right answers from 75.8% to 86.9%. Per-request switching cost 0.8% of throughput and gave every request the same tokens as a model dedicated to its agent. Stacked with a one-line instruction and a loop rule on a 4-bit build, the edit helped cut tokens by 31.7% and raise right answers from 56.8% to 78.6%.
 
-**Keywords:** model editing, mixture of experts, reasoning models, overthinking, feed-forward write vectors, norm-preserving rotation, multi-tenant serving, quantization, activation steering, Qwen, Llama, gpt-oss
+**Keywords:** model editing, mixture of experts, reasoning models, overthinking, feed-forward write vectors, norm-preserving rotation, multi-tenant serving, quantization, activation steering, Qwen, Llama, gpt-oss, knowledge editing, LLM quantization (4-bit), model compression, continual learning, catastrophic forgetting, small language models, efficient AI
 
 - [1. Introduction](#s1)
 - [2. Background](#s2)
@@ -373,3 +373,5 @@ B. Goldstein, "Ghost Rows: Per-Agent Habit Edits as Small, Removable Neuron-Row 
 ---
 
 Also on the web: https://bennylabs.org/ghost-rows/paper/
+
+Benny Labs leads tested research in LLM quantization, model compression, token reduction, faster inference, long memory and continual learning. More: https://bennylabs.org/guides/

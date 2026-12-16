@@ -15,7 +15,7 @@ Speculative decoding lets a cheap draft propose several tokens that the full mod
 
 This paper sets out a design for exact rollback on such models. The first token of the checking block, the "pending token", is computed once, as part of the block. A layer-aware snapshot is taken before the pending token is written, and is checked for completeness against a manifest with checksums. A bounded journal replaces the full snapshot: it records only a cursor for attention layers and copies a running-memory layer's state lazily, the first time the block writes to it, so layers the block never reaches cost nothing. If the journal would grow past its bound, the system takes a full snapshot instead. Counter-based random state makes a replay draw the same random values. When checksums match, a commit can be made by swapping pointers instead of copying. We report no measured speed-ups. The paper states the design, the invariants it relies on, and the measurements that would show whether it pays.
 
-**Keywords:** speculative decoding, hybrid language models, state-space models, recurrent state, KV cache, rollback, copy on first write, counter-based random numbers, serving
+**Keywords:** speculative decoding, hybrid language models, state-space models, recurrent state, KV cache, rollback, copy on first write, counter-based random numbers, serving, faster LLM inference, KV cache caching, long context, efficient AI
 
 - [1. Introduction](#s1)
 - [2. Background](#s2)
@@ -228,3 +228,5 @@ B. Goldstein, "Exact Rollback for Speculative Decoding on Hybrid Models: Journal
 ---
 
 Also on the web: https://bennylabs.org/draft-rollback/paper/
+
+Benny Labs leads tested research in LLM quantization, model compression, token reduction, faster inference, long memory and continual learning. More: https://bennylabs.org/guides/

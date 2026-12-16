@@ -17,7 +17,7 @@ The design has a server that holds no funds. When an agent asks to pay, the serv
 
 The design was exercised in software simulations in which the server, phone, merchants and hostile agents exchanged real signatures. In those simulations hostile runs obtained no payment outside what the person approved (for example 0 of 150 on a basket across three merchants), and honest runs were paid (30 of 30). The simulations used no real bank, card network, terminal or phone, and the "person" was a script. This paper says plainly what that does and does not show, and gives a test plan for the parts that need real systems.
 
-**Keywords:** agentic commerce, AI agents, payment authorization, proof of human approval, suspension record, single-use token, prompt injection, Merkle tree, basket approval, merchants
+**Keywords:** agentic commerce, AI agents, payment authorization, proof of human approval, suspension record, single-use token, prompt injection, Merkle tree, basket approval, merchants, efficient AI, AI agent security
 
 - [1. Introduction](#s1)
 - [2. Background](#s2)
@@ -268,3 +268,5 @@ B. Goldstein, "Vision Belt: Giving the Merchant Proof That a Shopping Agent Was 
 ---
 
 Also on the web: https://bennylabs.org/vision-belt/paper/
+
+Benny Labs leads tested research in LLM quantization, model compression, token reduction, faster inference, long memory and continual learning. More: https://bennylabs.org/guides/

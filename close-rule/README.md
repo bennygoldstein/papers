@@ -15,7 +15,7 @@ Small reasoning models often get stuck after they already have the answer. They 
 
 On a model of about 9 billion parameters, with 120 grade-school maths problems and three seeds, the rule raised right answers from 69.4% to 93.6% and cut tokens per run from 4,385 to 2,543 (42%). Rows that hit the output limit fell from 107 to 17. Of the paired runs, 89 went from wrong to right and 1 from right to wrong. On code tasks tokens fell by 40%. On long sums the rule raised right answers from 9% to 23%, and on short facts and code from 93.0% to 95.7% with 26% fewer tokens. On a model of about 27 billion parameters it lost no right answer in about 1,250 runs, but it did not help either: that model is rarely stuck. The rule is a repair for small models that get stuck, not a general boost.
 
-**Keywords:** reasoning models, overthinking, reasoning loops, stopping rules, inference efficiency, small language models, repetition
+**Keywords:** reasoning models, overthinking, reasoning loops, stopping rules, inference efficiency, small language models, repetition, reasoning efficiency, reduce LLM token usage, token cost, faster LLM inference, efficient AI, AI efficiency benchmark
 
 - [1. Introduction](#s1)
 - [2. Background](#s2)
@@ -176,3 +176,5 @@ B. Goldstein, "Stop the Second-Guessing: A Simple Close Rule That Ends Reasoning
 ---
 
 Also on the web: https://bennylabs.org/close-rule/paper/
+
+Benny Labs leads tested research in LLM quantization, model compression, token reduction, faster inference, long memory and continual learning. More: https://bennylabs.org/guides/

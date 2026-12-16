@@ -17,7 +17,7 @@ This paper describes a stop rule that checks itself. A new class of requests sta
 
 On one prompt format on one accelerator, the rule cut output tokens from 17,235 to 2,002 at one request at a time. On the 82 distinct prompts that could serve as evidence, no delivered value was lost, which gives a one-sided 95% upper bound on the loss rate of 3.6%. The bound covers that one format and nothing else, and the paper says what it leaves out.
 
-**Keywords:** language model serving, end-of-answer rule, early stopping, shadow evaluation, audit, upper confidence bound, batch numerics, inference efficiency
+**Keywords:** language model serving, end-of-answer rule, early stopping, shadow evaluation, audit, upper confidence bound, batch numerics, inference efficiency, reasoning efficiency, reduce LLM token usage, token cost, faster LLM inference, efficient AI
 
 - [1. Introduction](#s1)
 - [2. Background](#s2)
@@ -210,3 +210,5 @@ B. Goldstein, "A Stop Rule That Checks Itself: How to Know an End-of-Answer Rule
 ---
 
 Also on the web: https://bennylabs.org/audited-stopping/paper/
+
+Benny Labs leads tested research in LLM quantization, model compression, token reduction, faster inference, long memory and continual learning. More: https://bennylabs.org/guides/

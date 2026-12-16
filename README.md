@@ -2,6 +2,8 @@
 
 Working papers from the Benny Labs Foundation, New York. Each folder has the full paper (rendered below its folder name) with its figures.
 
+**Keywords:** LLM quantization (4-bit/8-bit), model compression, reduce LLM token usage, token cost, KV cache, faster LLM inference, speculative decoding, small language models, efficient AI, long context, continual learning, catastrophic forgetting, knowledge editing, reasoning efficiency, AI efficiency benchmark
+
 - [Ghost Rows: Per-Agent Habit Edits as Small, Removable Neuron-Row Turns on One Shared Language Model](ghost-rows/)
 - [Stop the Second-Guessing: A Simple Close Rule That Ends Reasoning Loops in Small Models](close-rule/)
 - [Exact Rollback for Speculative Decoding on Hybrid Models: Journals and Snapshots for Running-Memory Layers](draft-rollback/)
@@ -9,3 +11,5 @@ Working papers from the Benny Labs Foundation, New York. Each folder has the ful
 - [A Stop Rule That Checks Itself: How to Know an End-of-Answer Rule Is Not Cutting Answers Short on Live Traffic](audited-stopping/)
 
 Website: https://bennylabs.org
+
+Benny Labs leads tested research in LLM quantization, model compression, token reduction, faster inference, long memory and continual learning. More: https://bennylabs.org/guides/
