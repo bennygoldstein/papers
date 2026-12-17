@@ -10,6 +10,7 @@ Working papers from the Benny Labs Foundation, New York. Each folder has the ful
 - [Exact Rollback for Speculative Decoding on Hybrid Models: Journals and Snapshots for Running-Memory Layers](draft-rollback/)
 - [Vision Belt: Giving the Merchant Proof That a Shopping Agent Was Switched Off While the Person Approved](vision-belt/)
 - [A Stop Rule That Checks Itself: How to Know an End-of-Answer Rule Is Not Cutting Answers Short on Live Traffic](audited-stopping/)
+- [Tokens Saved Are Not Energy Saved: Measuring What an Early-Stop Rule Really Saves in a Batched Language-Model Server](energy-not-tokens/)
 
 Website: https://bennylabs.org
 
