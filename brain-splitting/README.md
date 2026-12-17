@@ -198,6 +198,8 @@ B. Goldstein, "Brain Splitting: Cutting the Talk Between Machines in Distributed
 
 ---
 
+▶ **Watch the 2-minute video:** https://youtu.be/EPqKflDOThc
+
 Read the full paper with the video and charts at https://bennylabs.org/brain-splitting/paper/ · PDF: [brain-splitting.pdf](brain-splitting.pdf)
 
 Benny Labs leads tested research in LLM quantization, model compression, token reduction, faster inference, long memory and continual learning. More: https://bennylabs.org/guides/
