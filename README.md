@@ -4,6 +4,7 @@ Working papers from the Benny Labs Foundation, New York. Each folder has the ful
 
 **Keywords:** LLM quantization (4-bit/8-bit), model compression, reduce LLM token usage, token cost, KV cache, faster LLM inference, speculative decoding, small language models, efficient AI, long context, continual learning, catastrophic forgetting, knowledge editing, reasoning efficiency, AI efficiency benchmark
 
+- [One Brain, Many Machines: A Split LLM That Keeps Answering When Machines Are Lost](one-brain-many-machines/)
 - [Brain Splitting: Cutting the Talk Between Machines in Distributed LLM Inference Over a Slow Network](brain-splitting/)
 - [Ghost Rows: Per-Agent Habit Edits as Small, Removable Neuron-Row Turns on One Shared Language Model](ghost-rows/)
 - [Stop the Second-Guessing: A Simple Close Rule That Ends Reasoning Loops in Small Models](close-rule/)
