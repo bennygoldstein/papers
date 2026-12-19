@@ -9,6 +9,8 @@ Eleven measured AI efficiency records, rolled into one small model that is born 
 **Benny Goldstein** · Benny Labs Foundation, New York · [b@bennylabs.org](mailto:b@bennylabs.org)  
 Working paper, December 2026 · Results measured December 10 to 16, 2026 · The main ideas are given in brief; the full recipe is available for license
 
+**Video (1:57):** [![Breathing Brain explained](https://img.youtube.com/vi/OP9j8b_UdzE/hqdefault.jpg)](https://youtu.be/OP9j8b_UdzE)
+
 ## Abstract
 
 Most AI models are trained once at a fixed size and compressed once at the end. Breathing Brain is a design for a model that never holds more than its lessons need. It is born already compressed, with every weight stored as a short code into a small shared table of values and most of its units asleep. When learning stalls it breathes in: it wakes the units its own mistakes point to, or adds precision to the weights whose rounding holds it back. At the end of every lesson it breathes out: it puts unused units back to sleep, lowers precision, heals itself by copying its own answers from just before the breath, and keeps the breath only if every lesson learned so far still passes. Otherwise it restores the saved copy.
