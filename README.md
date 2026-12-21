@@ -4,6 +4,7 @@ Working papers from the Benny Labs Foundation, New York. Each folder has the ful
 
 **Keywords:** LLM quantization (4-bit/8-bit), model compression, reduce LLM token usage, token cost, KV cache, faster LLM inference, speculative decoding, small language models, efficient AI, long context, continual learning, catastrophic forgetting, knowledge editing, reasoning efficiency, AI efficiency benchmark
 
+- [Never Forget: A Small Language Model That Learns New Lessons Without Losing Old Ones](never-forget/)
 - [Breathing Brain: One Model That Grows and Shrinks Through Every Lesson](breathing-brain/)
 - [Grow, Shrink, Check: Model Compression to 33 KB for a Small Language Model That Passes Hidden Exams](grow-shrink-check/)
 - [One Brain, Many Machines: A Split LLM That Keeps Answering When Machines Are Lost](one-brain-many-machines/)
