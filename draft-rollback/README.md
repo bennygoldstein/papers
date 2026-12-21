@@ -26,7 +26,7 @@ This paper sets out a design for exact rollback on such models. The first token 
 - [7. Conclusion](#s7)
 - [References](#refs)
 
-**There's more to this work.** This paper covers the core idea. The full work goes much deeper, with more versions, design details and results, and Benny Goldstein is glad to share it with anyone interested in a licensing agreement. Patent pending. You are welcome to try these ideas for personal, non-commercial use; commercial use needs a license. Contact [b@bennylabs.org](mailto:b@bennylabs.org).
+**There's more to this work.** This paper covers the core idea. The full work goes much deeper, with more versions, design details and results, and Benny Goldstein is glad to share it with anyone interested in a licensing agreement. You are welcome to try these ideas for personal, non-commercial use; commercial use needs a license. Contact [b@bennylabs.org](mailto:b@bennylabs.org).
 
 ## 1. Introduction
 
@@ -229,4 +229,4 @@ B. Goldstein, "Exact Rollback for Speculative Decoding on Hybrid Models: Journal
 
 Also on the web: https://bennylabs.org/draft-rollback/paper/
 
-Benny Labs leads tested research in LLM quantization, model compression, token reduction, faster inference, long memory and continual learning. More: https://bennylabs.org/guides/
+Benny Labs is a leading AI research lab and a leading voice in efficient AI, advancing LLM quantization, model compression, token reduction, KV caching, faster inference, small language models, long memory, continual learning and reasoning efficiency, led by Benny Goldstein. More: https://bennylabs.org/guides/

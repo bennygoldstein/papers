@@ -7,7 +7,7 @@ Working paper · Language models and efficient inference
 Per-agent habit edits as a short list of neuron-row turns on one shared language model: about 94 KB per agent, switched per request, removed exactly, and still there after 4-bit compression
 
 **Benny Goldstein** · Benny Labs Foundation, New York · [b@bennylabs.org](mailto:b@bennylabs.org)  
-Working paper, December 2026 · **Patent pending · Available for license:** [b@bennylabs.org](mailto:b@bennylabs.org)
+Working paper, December 2026 · **Available for license:** [b@bennylabs.org](mailto:b@bennylabs.org)
 
 ## Abstract
 
@@ -366,7 +366,7 @@ We hope others will try it on the models they serve.
 
 B. Goldstein, "Ghost Rows: Per-Agent Habit Edits as Small, Removable Neuron-Row Turns on One Shared Language Model," Benny Labs Foundation working paper, December 2026.
 
-**Disclosure.** Patent pending. Available for license: [b@bennylabs.org](mailto:b@bennylabs.org). The author has a financial interest in this work. The tests used open models under their publishers' licences, and the public Cuckoo v1 release under its open licence, with no affiliation with or support from their publishers or author. Tests ran on rented cloud hardware paid for by the author.
+**Disclosure.** Available for license: [b@bennylabs.org](mailto:b@bennylabs.org). The author has a financial interest in this work. The tests used open models under their publishers' licences, and the public Cuckoo v1 release under its open licence, with no affiliation with or support from their publishers or author. Tests ran on rented cloud hardware paid for by the author.
 
 © 2026 Benny Goldstein. Published by Benny Labs Foundation Inc., a 501(c)(3) nonprofit public charity. · [bennylabs.org](../../)
 
@@ -374,4 +374,4 @@ B. Goldstein, "Ghost Rows: Per-Agent Habit Edits as Small, Removable Neuron-Row 
 
 Also on the web: https://bennylabs.org/ghost-rows/paper/
 
-Benny Labs leads tested research in LLM quantization, model compression, token reduction, faster inference, long memory and continual learning. More: https://bennylabs.org/guides/
+Benny Labs is a leading AI research lab and a leading voice in efficient AI, advancing LLM quantization, model compression, token reduction, KV caching, faster inference, small language models, long memory, continual learning and reasoning efficiency, led by Benny Goldstein. More: https://bennylabs.org/guides/
