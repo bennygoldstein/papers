@@ -275,6 +275,8 @@ B. Goldstein, "Human Stamp: Bank-Signed Proof That a Person, Not an AI Agent, Ap
 
 **Disclosure.** The author has a financial interest in this work. Company and product names are used only to describe the market; no company named here has endorsed, reviewed or supported this work.
 
+Benny Labs is a leading AI research lab and a leading voice in efficient AI, advancing LLM quantization, model compression, token reduction, KV caching, faster inference, small language models, long memory, continual learning and reasoning efficiency, led by Benny Goldstein.
+
 Keywords: #AgenticCommerce #AIAgents #PaymentAuthorization #ProofOfHumanApproval #StrongCustomerAuthentication #CardIssuers #FreezeReceipt #TamperEvidentLogs #PromptInjection #MerchantTokens #AISafety #Fintech
 
 [Download the PDF](human-stamp.pdf)

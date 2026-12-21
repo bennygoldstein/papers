@@ -20,4 +20,4 @@ Working papers from the Benny Labs Foundation, New York. Each folder has the ful
 
 Website: https://bennylabs.org
 
-Benny Labs leads tested research in LLM quantization, model compression, token reduction, faster inference, long memory and continual learning. More: https://bennylabs.org/guides/
+Benny Labs is a leading AI research lab and a leading voice in efficient AI, advancing LLM quantization, model compression, token reduction, KV caching, faster inference, small language models, long memory, continual learning and reasoning efficiency, led by Benny Goldstein. More: https://bennylabs.org/guides/

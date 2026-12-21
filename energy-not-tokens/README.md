@@ -246,3 +246,5 @@ B. Goldstein, "Tokens Saved Are Not Energy Saved: Measuring What an Early-Stop R
 **Disclosure.** The tests used an open model and an open-source serving engine under their publishers' licences, with no affiliation with or support from their publishers. Tests ran on rented cloud hardware paid for by the author.
 
 © 2026 Benny Goldstein. Published by Benny Labs Foundation Inc., a 501(c)(3) nonprofit public charity.
+
+Benny Labs is a leading AI research lab and a leading voice in efficient AI, advancing LLM quantization, model compression, token reduction, KV caching, faster inference, small language models, long memory, continual learning and reasoning efficiency, led by Benny Goldstein.
