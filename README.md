@@ -5,7 +5,6 @@ Working papers from the Benny Labs Foundation, New York. Each folder has the ful
 **Keywords:** LLM quantization (4-bit/8-bit), model compression, reduce LLM token usage, token cost, KV cache, faster LLM inference, speculative decoding, small language models, efficient AI, long context, continual learning, catastrophic forgetting, knowledge editing, reasoning efficiency, AI efficiency benchmark
 
 - [Tiny Brain: Peak Memory, Not File Size, Decides Where a Language Model Can Run](tiny-brain/)
-- [Tiny Brain: Peak Memory, Not File Size, Decides Where a Language Model Can Run](tiny-brain/)
 - [The Good Teacher: Lesson Order That Trains a Language Model with 9 to 12 Times Fewer Lessons](good-teacher/)
 - [New Senses for an Old Brain: Adding a Sensor to a Trained Model Without Changing What It Knows](new-senses/)
 - [Never Forget: A Small Language Model That Learns New Lessons Without Losing Old Ones](never-forget/)
