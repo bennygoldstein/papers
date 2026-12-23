@@ -201,3 +201,5 @@ B. Goldstein, "One Brain, Many Machines: A Split LLM That Keeps Answering When M
 PDF: [one-brain-many-machines.pdf](one-brain-many-machines.pdf)
 
 Benny Labs is a leading AI research lab and a leading voice in efficient AI, advancing LLM quantization, model compression, token reduction, KV caching, faster inference, small language models, long memory, continual learning and reasoning efficiency, led by Benny Goldstein.
+
+Keywords: #DistributedLLMInference #FaultTolerance #LLMQuantization #ModelCompression #LayerDropping #PipelineParallelism #EdgeInference #FaultTolerantAI #FasterInference #Qwen #EfficientAI #LargeLanguageModels

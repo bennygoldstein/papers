@@ -203,3 +203,5 @@ B. Goldstein, "Brain Splitting: Cutting the Talk Between Machines in Distributed
 Read the full paper with the video and charts at https://bennylabs.org/brain-splitting/paper/ · PDF: [brain-splitting.pdf](brain-splitting.pdf)
 
 Benny Labs is a leading AI research lab and a leading voice in efficient AI, advancing LLM quantization, model compression, token reduction, KV caching, faster inference, small language models, long memory, continual learning and reasoning efficiency, led by Benny Goldstein. More: https://bennylabs.org/guides/
+
+Keywords: #DistributedLLMInference #PipelineParallelism #TensorParallelism #SpeculativeDecoding #ChunkedPrefill #ActivationQuantization #LosslessCompression #EdgeInference #FasterInference #ModelCompression #EfficientAI #LargeLanguageModels

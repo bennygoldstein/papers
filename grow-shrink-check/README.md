@@ -250,7 +250,7 @@ B. Goldstein, "Grow, Shrink, Check: Model Compression to 33 KB for a Small Langu
 
 > **Disclosure.** All tests ran on rented machines paid for by Benny Labs. No model publisher or other party supported this work. The recipe is given only in outline, as stated in Section 7.
 
-Keywords: #SmallLanguageModels #ModelCompression #LLMQuantization #EfficientAI #GrowingNeuralNetworks #TinyML
+Keywords: #SmallLanguageModels #ModelCompression #LLMQuantization #EfficientAI #GrowingNeuralNetworks #TinyML #AIEfficiencyBenchmarks #ContinualLearning #EdgeAI #HiddenTestSets #AIEvaluation #MachineLearning
 
 ---
 

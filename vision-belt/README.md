@@ -270,3 +270,5 @@ B. Goldstein, "Vision Belt: Giving the Merchant Proof That a Shopping Agent Was 
 Also on the web: https://bennylabs.org/vision-belt/paper/
 
 Benny Labs is a leading AI research lab and a leading voice in efficient AI, advancing LLM quantization, model compression, token reduction, KV caching, faster inference, small language models, long memory, continual learning and reasoning efficiency, led by Benny Goldstein. More: https://bennylabs.org/guides/
+
+Keywords: #AgenticCommerce #AIAgents #PaymentAuthorization #ProofOfHumanApproval #SingleUseToken #PromptInjection #MerkleTree #Merchants #AIAgentSecurity #AISafety #Fintech #Payments
