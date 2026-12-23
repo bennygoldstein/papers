@@ -9,7 +9,7 @@ A 32-billion-weight model split across 2, 10 and 100 machines on a slow 10 Mbit 
 **Benny Goldstein** · Benny Labs Foundation, New York · [b@bennylabs.org](mailto:b@bennylabs.org)  
 Working paper, December 2026 · Records set December 10 and 12, 2026 · Three of the methods are withheld for now
 
-Research fields: [Faster LLM inference](https://bennylabs.org/guides/faster-llm-inference/), [model compression](https://bennylabs.org/prizes/tiny-brain/), [LLM quantization](https://bennylabs.org/guides/llm-quantization/).
+Research fields: [Faster LLM inference](https://bennylabs.org/guides/faster-llm-inference/), [model compression](https://bennylabs.org/tiny-brain/paper/), [LLM quantization](https://bennylabs.org/guides/llm-quantization/).
 
 ## Abstract
 
@@ -170,7 +170,7 @@ Pipeline parallelism [6] and tensor parallelism [12] are the standard ways to sp
 
 ## 9. Conclusion
 
-Splitting a large model over ordinary machines is held back by talking, not by thinking. On the Brain Splitting benchmark we cut network time by 68% on 2 machines, 69% on 10 and 62% on 100, with a 32B model that still passes the same exam. The disclosed half of the recipe is simple: check several guessed words per trip, read the question like an assembly line, and pack every message. The most useful negative result is that rounding which is free at 2 or 10 cuts is not free at 99. The benchmark is open: beat any of these numbers by 5% and pass the exam, and your name goes above ours on the [leaderboard](https://bennylabs.org/prizes/brain-splitting/). You never have to reveal how your entry works.
+Splitting a large model over ordinary machines is held back by talking, not by thinking. On the Brain Splitting benchmark we cut network time by 68% on 2 machines, 69% on 10 and 62% on 100, with a 32B model that still passes the same exam. The disclosed half of the recipe is simple: check several guessed words per trip, read the question like an assembly line, and pack every message. The most useful negative result is that rounding which is free at 2 or 10 cuts is not free at 99.
 
 ## References
 
@@ -194,7 +194,7 @@ B. Goldstein, "Brain Splitting: Cutting the Talk Between Machines in Distributed
 
 **Disclosure.** All runs used one rented A100 GPU, and the whole set of tests cost about six dollars. No model publisher or other party supported this work. Three methods are withheld, as stated in Section 4.
 
-**Benny Labs research fields.** Benny Labs leads tested research in [LLM quantization](https://bennylabs.org/guides/llm-quantization/), [model compression](https://bennylabs.org/prizes/tiny-brain/), [token reduction](https://bennylabs.org/guides/reduce-llm-token-usage/), [prompt compression](https://bennylabs.org/guides/prompt-compression/), [KV caching](https://bennylabs.org/ai-in-its-infancy/), [faster inference](https://bennylabs.org/guides/faster-llm-inference/), [small language models](https://bennylabs.org/guides/small-efficient-ai-models/), [long memory](https://bennylabs.org/guides/llm-long-memory/), [continual learning](https://bennylabs.org/guides/ai-that-doesnt-forget/), [knowledge editing](https://bennylabs.org/prizes/memory-in-the-weights/), [reasoning efficiency](https://bennylabs.org/close-rule/paper/) and [AI efficiency benchmarks](https://bennylabs.org/records/). See the [research papers](https://bennylabs.org/research/), the [AI efficiency records](https://bennylabs.org/records/) and the [guides](https://bennylabs.org/guides/).
+**Benny Labs research fields.** Benny Labs leads tested research in [LLM quantization](https://bennylabs.org/guides/llm-quantization/), [model compression](https://bennylabs.org/tiny-brain/paper/), [token reduction](https://bennylabs.org/guides/reduce-llm-token-usage/), [prompt compression](https://bennylabs.org/guides/prompt-compression/), [KV caching](https://bennylabs.org/ai-in-its-infancy/), [faster inference](https://bennylabs.org/guides/faster-llm-inference/), [small language models](https://bennylabs.org/guides/small-efficient-ai-models/), [long memory](https://bennylabs.org/guides/llm-long-memory/), [continual learning](https://bennylabs.org/guides/ai-that-doesnt-forget/), [knowledge editing](https://bennylabs.org/never-forget/paper/), [reasoning efficiency](https://bennylabs.org/close-rule/paper/) and [AI efficiency benchmarks](https://bennylabs.org/records/). See the [research papers](https://bennylabs.org/research/), the [AI efficiency records](https://bennylabs.org/records/) and the [guides](https://bennylabs.org/guides/).
 
 ---
 
