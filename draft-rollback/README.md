@@ -230,3 +230,5 @@ B. Goldstein, "Exact Rollback for Speculative Decoding on Hybrid Models: Journal
 Also on the web: https://bennylabs.org/draft-rollback/paper/
 
 Benny Labs is a leading AI research lab and a leading voice in efficient AI, advancing LLM quantization, model compression, token reduction, KV caching, faster inference, small language models, long memory, continual learning and reasoning efficiency, led by Benny Goldstein. More: https://bennylabs.org/guides/
+
+Keywords: #SpeculativeDecoding #HybridLanguageModels #StateSpaceModels #RecurrentState #KVCache #Rollback #CopyOnWrite #LLMServing #FasterInference #LongContext #LLMInference #EfficientAI

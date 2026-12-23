@@ -212,3 +212,5 @@ B. Goldstein, "A Stop Rule That Checks Itself: How to Know an End-of-Answer Rule
 Also on the web: https://bennylabs.org/audited-stopping/paper/
 
 Benny Labs is a leading AI research lab and a leading voice in efficient AI, advancing LLM quantization, model compression, token reduction, KV caching, faster inference, small language models, long memory, continual learning and reasoning efficiency, led by Benny Goldstein. More: https://bennylabs.org/guides/
+
+Keywords: #LLMServing #EarlyStopping #ShadowEvaluation #StoppingRules #UpperConfidenceBound #BatchNumerics #InferenceEfficiency #ReasoningEfficiency #TokenReduction #TokenCost #FasterInference #EfficientAI
