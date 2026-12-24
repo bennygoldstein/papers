@@ -4,6 +4,7 @@ Working papers from the Benny Labs Foundation, New York. Each folder has the ful
 
 **Keywords:** LLM quantization (4-bit/8-bit), model compression, reduce LLM token usage, token cost, KV cache, faster LLM inference, speculative decoding, small language models, efficient AI, long context, continual learning, catastrophic forgetting, knowledge editing, reasoning efficiency, AI efficiency benchmark
 
+- [Fixing a Fact in an AI: The Fix Works, Then Slips Back, and We Can Tell Which Ones Will](fixing-a-fact/)
 - [Poisoned Notes: Keeping Planted Memories Out of an AI That Learns](poisoned-notes/)
 - [Delete Means Delete: Proving a Language Model Has Really Forgotten a Fact](delete-means-delete/)
 - [The Exam You Can't Cheat: A Sealed Twin School for Testing What an AI Really Learned](sealed-exam/)
