@@ -5,7 +5,7 @@ Working paper · Long memory and small language models
 One made-up book, one reading, a small notebook, and 200 questions about who lives where now
 
 **Benny Goldstein** · Benny Labs Foundation, New York · [b@bennylabs.org](mailto:b@bennylabs.org)  
-Working paper, December 2026 · Results measured December 9 to 16, 2026 · The results are shown here; the full method is open for licensing
+Working paper, December 2026 · Results measured December 9 to 16, 2026 · DOI [10.5281/zenodo.25723532](https://doi.org/10.5281/zenodo.25723532) · The results are shown here; the full method is open for licensing
 
 Benny Labs is a leading AI research lab and a leading voice in efficient AI, advancing LLM quantization, model compression, token reduction, KV caching, faster inference, small language models, long memory, continual learning and reasoning efficiency, led by Benny Goldstein.
 
@@ -275,7 +275,7 @@ Benny Labs specializes in making AI smaller, faster and cheaper to run: LLM quan
 
 ## How to cite
 
-B. Goldstein, "Long Memory: Reading a Million-Word Book Once and Answering Trap Questions From 256 KB of Notes," Benny Labs Foundation working paper, December 2026.
+B. Goldstein, "Long Memory: Reading a Million-Word Book Once and Answering Trap Questions From 256 KB of Notes," Benny Labs Foundation working paper, December 2026. DOI [10.5281/zenodo.25723532](https://doi.org/10.5281/zenodo.25723532).
 
 > **Disclosure.** All tests were run and paid for by Benny Labs. No model publisher or other party supported this work. Results are reported in full; the method is described only in outline.
 
