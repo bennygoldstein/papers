@@ -4,6 +4,7 @@ Working papers from the Benny Labs Foundation, New York. Each folder has the ful
 
 **Keywords:** LLM quantization (4-bit/8-bit), model compression, reduce LLM token usage, token cost, KV cache, faster LLM inference, speculative decoding, small language models, efficient AI, long context, continual learning, catastrophic forgetting, knowledge editing, reasoning efficiency, AI efficiency benchmark
 
+- [Same Answers, Faster: Four Speed-Ups for Language Models, Each Checked Against the Original Output](same-answers-faster/)
 - [AI Efficiency Records: Eleven Benchmarks, One Number Each](efficiency-records/)
 - [Who Pays for a Bad Sensor: Smart Building Controllers That Win on Clean Data Can Break First](smart-buildings/)
 - [Shared AI Server Privacy: Can One Customer's Data Leak to Another, and What Stopped It in Our Tests](shared-server-secrets/)
