@@ -4,6 +4,7 @@ Working papers from the Benny Labs Foundation, New York. Each folder has the ful
 
 **Keywords:** LLM quantization (4-bit/8-bit), model compression, reduce LLM token usage, token cost, KV cache, faster LLM inference, speculative decoding, small language models, efficient AI, long context, continual learning, catastrophic forgetting, knowledge editing, reasoning efficiency, AI efficiency benchmark
 
+- [Fast Learner: Passing a Hidden Exam After Fewer Lessons, From 2,585,600 to 1,689,600](fast-learner/)
 - [Learn from Hurt: An AI That Masters New Worlds With Fewer and Fewer Mistakes](learn-from-hurt/)
 - [AI Game Agents: One Small Program per Game, Backed by a Random-Play Safety Net](game-safety-net/)
 - [Self-Taught AI: An Empty Brain That Learns a New Language From Nothing but Yes and No](yes-and-no/)
